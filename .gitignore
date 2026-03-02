@@ -1,0 +1,10 @@
+# Python Backend
+venv/
+__pycache__/
+*.db
+.env
+
+# React Frontend
+frontend/node_modules/
+frontend/dist/
+.DS_Store
